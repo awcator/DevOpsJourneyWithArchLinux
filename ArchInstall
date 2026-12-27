@@ -388,3 +388,8 @@ su -                    # blocked - this one does check root's hash
 # Check lockout state / reset counter:
 faillock --user $USER
 faillock --user $USER --reset
+
+
+#Privacy
+sudo -A systemctl mask geoclue.service
+
